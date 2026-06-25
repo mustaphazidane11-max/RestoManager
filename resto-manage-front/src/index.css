@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-dark: #121212;
+  --color-brand-card: #1e1e1e;
+  --color-brand-accent: #ea580c; /* Orange d l-resto */
+  --color-brand-muted: #a3a3a3;
+}
+
+body {
+  background-color: var(--color-brand-dark);
+  color: #f3f4f6; /* text-gray-100 */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
